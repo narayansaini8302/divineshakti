@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({
   description:
     "Skilled, unskilled, industrial, factory, security, housekeeping, and contract manpower staffing solutions across India.",
   path: "/manpower-staffing",
-  image: "/images/manpower/mumbai-factory-workers.jpg",
+  image: "/images/manpower/manpower-staffing-team.jpg",
   keywords: ["manpower supply", "labour contractor", "contract staffing India"],
 });
 
@@ -16,8 +16,8 @@ export default function ManpowerPage() {
       eyebrow="Workforce Solutions"
       title="Manpower & Staffing Solutions"
       description="Dependable skilled, semi-skilled, and general workforce support for Indian industrial, commercial, and administrative operations."
-      image="/images/manpower/mumbai-factory-workers.jpg"
-      imageAlt="Indian industrial workers operating manufacturing machinery in Mumbai"
+      image="/images/manpower/manpower-staffing-team.jpg"
+      imageAlt="DivineShakti manpower and staffing team ready for workplace deployment"
       categories={[
         "Skilled manpower",
         "Unskilled manpower",
@@ -46,7 +46,6 @@ export default function ManpowerPage() {
       ]}
       industries={[
         "Manufacturing",
-        "Construction",
         "Warehousing",
         "Logistics",
         "Healthcare",

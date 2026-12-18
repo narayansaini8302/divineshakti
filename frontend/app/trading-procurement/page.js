@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({
   description:
     "Wholesale trading, bulk procurement, vendor sourcing, institutional purchasing, and supply chain coordination.",
   path: "/trading-procurement",
-  image: "/images/material-supply/mumbai-metal-warehouse.jpg",
+  image: "/images/material-supply/trading-procurement-logistics.jpg",
   keywords: ["bulk procurement India", "wholesale trading", "vendor sourcing"],
 });
 
@@ -16,8 +16,8 @@ export default function TradingProcurementPage() {
       eyebrow="Procurement Services"
       title="Trading & Procurement"
       description="Structured wholesale trading, vendor sourcing, and bulk procurement coordination for industrial goods and institutional requirements."
-      image="/images/material-supply/mumbai-metal-warehouse.jpg"
-      imageAlt="Industrial metal rods and bulk material warehouse in Mumbai"
+      image="/images/material-supply/trading-procurement-logistics.jpg"
+      imageAlt="Container yard, logistics fleet, and supply chain procurement operations"
       categories={[
         "Wholesale trading",
         "Bulk procurement",

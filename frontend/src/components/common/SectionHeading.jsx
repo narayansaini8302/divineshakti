@@ -1,17 +1,17 @@
-export default function SectionHeading({ eyebrow, title, text, centered = false }) {
+export default function SectionHeading({ eyebrow, title, text, centered = false, light = false }) {
   return (
     <div className={centered ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
       {eyebrow && (
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-[#FDA4AF]">
+        <p className={`mb-3 text-xs font-bold uppercase tracking-[0.22em] ${light ? "text-[#E8DCC4]" : "text-[#A68A56]"}`}>
           {eyebrow}
         </p>
       )}
-      <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+      <h2 className={`text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl ${light ? "text-white" : "text-[#1E293B]"}`}>
         {title}
       </h2>
       <div className={`gold-line my-5 ${centered ? "mx-auto" : ""}`} />
       {text && (
-        <p className="text-base leading-7 text-[#FCE7EC]/90">
+        <p className={`text-base leading-7 ${light ? "text-[#E8DCC4]/90" : "text-[#64748B]"}`}>
           {text}
         </p>
       )}

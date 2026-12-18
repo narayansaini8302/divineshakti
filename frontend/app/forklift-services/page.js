@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({
   description:
     "Short-term and long-term diesel forklift rental plus breakdown repair, hydraulic, engine, and preventive maintenance services.",
   path: "/forklift-services",
-  image: "/images/forklift/warehouse-forklift.jpg",
+  image: "/images/forklift/diesel-forklift-service.jpg",
   keywords: ["diesel forklift rental India", "forklift repair services", "warehouse equipment rental"],
 });
 
@@ -16,8 +16,8 @@ export default function ForkliftServicesPage() {
       eyebrow="Equipment Solutions"
       title="Forklift Rental & Repair Services"
       description="Dependable forklift rental and responsive repair support for Indian warehouses, logistics hubs, and manufacturing operations."
-      image="/images/forklift/warehouse-forklift.jpg"
-      imageAlt="Counterbalance forklift inside an industrial warehouse bay"
+      image="/images/forklift/diesel-forklift-service.jpg"
+      imageAlt="Heavy-duty diesel forklift handling industrial containers"
       categories={[
         "Short-term diesel forklift rental",
         "Long-term diesel forklift rental",

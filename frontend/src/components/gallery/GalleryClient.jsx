@@ -76,12 +76,12 @@ export default function GalleryClient() {
             initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1], delay: prefersReducedMotion ? 0 : idx * 0.06 }}
-            className="gloss-panel group overflow-hidden rounded-xl border border-white/15 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#F5B8C6]"
+            className="gloss-panel group overflow-hidden rounded-xl border border-[#E8DCC4] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#C5A875]"
           >
             <button
               type="button"
               onClick={() => setSelectedIndex(idx)}
-              className="relative block h-64 w-full overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]"
+              className="relative block aspect-[3/2] w-full overflow-hidden text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]"
               aria-label={`View ${item.title}`}
             >
               <Image
@@ -89,7 +89,7 @@ export default function GalleryClient() {
                 alt={`${item.title} — ${item.location}`}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent opacity-80 transition-opacity group-hover:opacity-95" />
               <span className="absolute left-3.5 top-3.5 inline-flex items-center gap-1 rounded-full bg-slate-950/70 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">

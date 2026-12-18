@@ -10,43 +10,38 @@ const industryCards = [
   {
     title: "Manufacturing",
     description: "Production operators, plant staffing, facility upkeep, and industrial supply.",
-    image: "/images/industries/mumbai-machinery-workshop.jpg",
+    image: "/images/industries/manufacturing-assembly-line.jpg",
   },
   {
     title: "Warehousing & Logistics",
     description: "Material handling teams, forklift rental, repair, and storage support.",
-    image: "/images/forklift/warehouse-forklift.jpg",
-  },
-  {
-    title: "Construction",
-    description: "Skilled civil labour, site support, and bulk project material coordination.",
-    image: "/images/manpower/kerala-construction-workers.jpg",
+    image: "/images/forklift/diesel-forklift-service.jpg",
   },
   {
     title: "Corporate Offices",
     description: "Administrative staffing, housekeeping, electrical, and facility maintenance.",
-    image: "/images/facility-management/mumbai-industrial-facility.jpg",
+    image: "/images/manpower/manpower-staffing-team.jpg",
   },
   {
     title: "Hospitality",
     description: "Housekeeping teams, food grain supply, and property maintenance.",
-    image: "/images/material-supply/india-rice-grains.jpg",
+    image: "/images/material-supply/material-general-supply.jpg",
   },
   {
     title: "Retail & Distribution",
     description: "Bulk provisions, packaging supplies, and wholesale procurement.",
-    image: "/images/material-supply/mumbai-grocery-supply.jpg",
+    image: "/images/material-supply/trading-procurement-logistics.jpg",
   },
   {
     title: "Industrial Operations",
     description: "Multi-division workforce, power utility maintenance, and equipment readiness.",
-    image: "/images/facility-management/pune-power-facility.jpg",
+    image: "/images/facility-management/facility-management-team.jpg",
   },
 ];
 
 export default function IndustriesSection() {
   return (
-    <section className="section-pad bg-[#1B0108]">
+    <section className="section-pad bg-[#FAF9F6]">
       <Container>
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
@@ -56,38 +51,36 @@ export default function IndustriesSection() {
           />
           <Link
             href="/industries"
-            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#E8D5A3] transition-colors hover:text-white"
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#334155] transition-colors hover:text-[#C5A875]"
           >
             Explore All Industries
             <ArrowRight size={15} />
           </Link>
         </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {industryCards.map((industry, index) => {
-            const isFeatured = index === 0;
             return (
               <Reveal
                 key={industry.title}
                 delay={index * 0.04}
-                className={isFeatured ? "sm:col-span-2" : ""}
               >
                 <MotionCard y={-5}>
                   <Link
                     href="/industries"
-                    className="glow-card group relative block h-64 overflow-hidden rounded-2xl border border-[#E2E8F0] shadow-sm hover:border-[#FDA4AF]/70"
+                    className="glow-card group relative block aspect-[3/2] w-full overflow-hidden rounded-2xl border border-[#E8DCC4] shadow-sm hover:border-[#C5A875]"
                   >
                     <Image
                       src={industry.image}
                       alt={`${industry.title} operations`}
                       fill
-                      sizes={isFeatured ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 50vw, 25vw"}
-                      className="object-cover transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover object-top transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#2A020C]/90 via-[#2A020C]/45 to-[#2A020C]/15 transition-opacity duration-300 group-hover:from-[#2A020C]/95" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B]/90 via-[#1E293B]/45 to-[#1E293B]/15 transition-opacity duration-300 group-hover:from-[#1E293B]/95" />
                     <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                       <h3 className="text-xl font-extrabold text-white">{industry.title}</h3>
-                      <p className="mt-1.5 text-sm leading-6 text-[#FCE7EC]/90">
+                      <p className="mt-1.5 text-sm leading-6 text-[#E8DCC4]/95">
                         {industry.description}
                       </p>
                     </div>

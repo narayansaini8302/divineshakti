@@ -11,18 +11,17 @@ export default function GalleryPreview() {
   const featured = galleryItems.slice(0, 6);
 
   return (
-    <section className="section-pad bg-[#160106] text-white">
+    <section className="section-pad bg-white text-[#1E293B]">
       <Container>
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
-            light
             eyebrow="Operations Gallery"
             title="Indian Workforce & Industrial Environments"
             text="Authentic scenes representing our service divisions across manufacturing, facility upkeep, material supply, and warehouse logistics in India."
           />
           <Link
             href="/gallery"
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-[#FDA4AF]/50 bg-[#1E293B] px-5 py-3 text-sm font-bold text-[#FCE7EC] transition hover:-translate-y-0.5 hover:border-[#FDA4AF] hover:text-white"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-[#E8DCC4] bg-[#FAF9F6] px-5 py-3 text-sm font-bold text-[#1E293B] transition hover:-translate-y-0.5 hover:border-[#C5A875] hover:bg-[#F3EFE7]"
           >
             View Full Gallery
             <ArrowRight size={16} />
@@ -35,14 +34,14 @@ export default function GalleryPreview() {
               <MotionCard y={-6}>
                 <Link
                   href="/gallery"
-                  className="glow-card group relative block h-64 overflow-hidden rounded-xl border border-white/15 bg-[#1E293B] hover:border-[#FDA4AF]/75"
+                  className="glow-card group relative block aspect-[3/2] w-full overflow-hidden rounded-xl border border-[#E8DCC4] bg-[#1E293B] hover:border-[#C5A875]"
                 >
                 <Image
                   src={item.src}
                   alt={`${item.title} in ${item.location}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                  className="object-cover object-top transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
                 <span className="absolute left-3.5 top-3.5 inline-flex items-center gap-1 rounded-full bg-slate-950/70 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">

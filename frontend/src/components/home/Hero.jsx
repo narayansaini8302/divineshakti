@@ -23,29 +23,65 @@ const heroFeatures = [
     icon: Users,
     title: "Manpower & Staffing",
     subtitle: "Skilled & General Workforce",
+    divisionIndex: 0,
   },
   {
     icon: ShieldCheck,
     title: "Facility & Operations",
     subtitle: "Upkeep, Safety & Maintenance",
+    divisionIndex: 1,
   },
   {
     icon: CheckCircle2,
     title: "Supply & Diesel Forklifts",
     subtitle: "Procurement & Equipment Services",
+    divisionIndex: 4,
   },
 ];
 
 const quickDivisions = [
-  { label: "Manpower & Staffing", href: "/manpower-staffing", icon: Users },
-  { label: "Facility Management", href: "/facility-management", icon: Building2 },
-  { label: "Material & General Supply", href: "/material-supply", icon: PackageCheck },
-  { label: "Trading & Procurement", href: "/trading-procurement", icon: Truck },
-  { label: "Diesel Forklift Rental & Repair", href: "/forklift-services", icon: Forklift },
+  {
+    label: "Manpower & Staffing",
+    href: "/manpower-staffing",
+    icon: Users,
+    image: "/images/manpower/manpower-staffing-team.jpg",
+    summary: "Skilled operators, industrial labour, security, housekeeping & contract staffing.",
+  },
+  {
+    label: "Facility Management",
+    href: "/facility-management",
+    icon: Building2,
+    image: "/images/facility-management/facility-management-team.jpg",
+    summary: "Commercial housekeeping, industrial cleaning, electrical & plumbing upkeep.",
+  },
+  {
+    label: "Material & General Supply",
+    href: "/material-supply",
+    icon: PackageCheck,
+    image: "/images/material-supply/material-general-supply.jpg",
+    summary: "Bulk food grains, hygiene chemicals, safety PPE & industrial consumables.",
+  },
+  {
+    label: "Trading & Procurement",
+    href: "/trading-procurement",
+    icon: Truck,
+    image: "/images/material-supply/trading-procurement-logistics.jpg",
+    summary: "Wholesale trading, vendor sourcing & institutional bulk purchasing.",
+  },
+  {
+    label: "Diesel Forklift Rental & Repair",
+    href: "/forklift-services",
+    icon: Forklift,
+    image: "/images/forklift/diesel-forklift-service.jpg",
+    summary: "Short/long-term diesel forklift rental, breakdown repair & preventive servicing.",
+  },
 ];
 
 export default function Hero() {
   const [hasScrolled, setHasScrolled] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const activeDivision = quickDivisions[activeIndex];
 
   useEffect(() => {
     const onScroll = () => setHasScrolled(window.scrollY > 40);
@@ -55,57 +91,37 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative flex min-h-[calc(100vh-80px)] flex-col justify-between overflow-hidden bg-[#2A020C] text-white">
-      {/* Full-Bleed Background Indian Industrial Photo */}
-      <div className="absolute inset-0">
-        <motion.div
-          initial={{ scale: 1.05, opacity: 0.85 }}
-          animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 1.35, ease: [0.22, 1, 0.36, 1] }}
-          className="relative h-full w-full"
-        >
-          <Image
-            src="/images/manpower/hyderabad-plant-team.jpg"
-            alt="Indian industrial workers in safety gear at a manufacturing facility"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-center"
-          />
-        </motion.div>
-
-        {/* Balanced Royal Maroon Gradient & Glossy Ambient Lighting */}
-        <div className="absolute inset-0 bg-[linear-gradient(100deg,rgba(42,2,12,0.95)_0%,rgba(42,2,12,0.88)_45%,rgba(74,4,22,0.68)_75%,rgba(42,2,12,0.72)_100%)]" />
-        <div
-          className="pointer-events-none absolute inset-0 opacity-35"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle at 18% 25%, rgba(163,22,55,0.42), transparent 48%), radial-gradient(circle at 82% 28%, rgba(197,162,83,0.2), transparent 45%)",
-          }}
-        />
-      </div>
+    <section className="relative flex min-h-[calc(100vh-80px)] flex-col justify-between overflow-hidden bg-[#FAF9F6] text-[#1E293B]">
+      {/* Subtle Ambient Warm-White & Champagne Lighting */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-70"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 82% 18%, rgba(232, 220, 196, 0.45), transparent 46%), radial-gradient(circle at 12% 78%, rgba(243, 239, 231, 0.85), transparent 50%)",
+        }}
+      />
 
       {/* Main Split Editorial Hero Content */}
-      <div className="container-shell relative z-10 grid flex-1 items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
-        {/* Left Column */}
+      <div className="container-shell relative z-10 grid flex-1 items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        {/* Left Column: Editorial Typography & Division Selector */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-[#C5A253]/55 bg-[#4A0416]/70 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#E8D5A3] shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_0_24px_rgba(197,162,83,0.18)] backdrop-blur-sm">
-            <span className="dot-glow h-2 w-2 rounded-full bg-[#C5A253]" />
+          <div className="mb-5 inline-flex items-center gap-2.5 rounded-full border border-[#E8DCC4] bg-white px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#334155] shadow-xs">
+            <span className="dot-glow h-2 w-2 rounded-full bg-[#C5A875]" />
             YOUR TRUSTED INDUSTRIAL &amp; BUSINESS PARTNER
           </div>
 
-          <h1 className="text-4xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[54px]">
-            Building Stronger Businesses Through{" "}
-            <span className="text-[#FDA4AF]">Reliable Solutions.</span>
+          <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-[#1E293B] sm:text-5xl lg:text-[54px]">
+            Supporting Business Growth with{" "}
+            <span className="text-[#C5A875]">Excellence and Reliability</span>
           </h1>
 
-          <div className="my-6 h-[3px] w-14 bg-gradient-to-r from-[#C5A253] to-[#E8D5A3]" />
+          <div className="my-6 h-[3px] w-14 bg-gradient-to-r from-[#C5A875] to-[#E8DCC4]" />
 
-          <p className="max-w-xl text-base leading-7 text-[#FCE7EC]/95 sm:text-lg sm:leading-8">
+          <p className="max-w-xl text-base leading-7 text-[#64748B] sm:text-lg sm:leading-8">
             From workforce management and facility operations to industrial supply, procurement and diesel forklift services, Divine Shakti Labour Solution Pvt. Limited delivers dependable solutions that keep businesses moving.
           </p>
 
@@ -119,90 +135,128 @@ export default function Hero() {
             </Button>
           </div>
 
-          <p className="mt-7 flex items-center gap-2.5 text-xs font-semibold tracking-wide text-[#FCE7EC]/85 sm:text-sm">
-            <ShieldCheck size={16} className="shrink-0 text-[#C5A253]" />
-            <span>One Partner. Five Business Divisions. Complete Operational Support.</span>
-          </p>
+          {/* Interactive Division Selector Pills */}
+          <div className="mt-8 border-t border-[#E8DCC4] pt-5">
+            <p className="mb-2.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#A68A56]">
+              Explore Five Business Divisions
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {quickDivisions.map((item, idx) => {
+                const isSelected = idx === activeIndex;
+                return (
+                  <button
+                    key={item.href}
+                    type="button"
+                    onMouseEnter={() => setActiveIndex(idx)}
+                    onClick={() => setActiveIndex(idx)}
+                    className={`rounded-full border px-3.5 py-1.5 text-xs font-bold transition-all duration-300 ${
+                      isSelected
+                        ? "border-[#1E293B] bg-[#1E293B] text-[#E8DCC4] shadow-xs"
+                        : "border-[#E8DCC4] bg-white text-[#475569] hover:border-[#C5A875] hover:text-[#1E293B]"
+                    }`}
+                  >
+                    {item.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </motion.div>
 
-        {/* Right Column: Modern Glossy Service Divisions Panel */}
+        {/* Right Column: Large Framed Workforce Photograph + Floating Info Panel */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.3, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-          className="gloss-panel-dark rounded-2xl border border-white/20 p-6 backdrop-blur-md sm:p-7"
+          transition={{ duration: 1.0, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+          className="relative"
         >
-          <div className="flex items-center justify-between border-b border-white/15 pb-4">
-            <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#FDA4AF]">
-                Integrated Divisions
-              </p>
-              <h2 className="mt-1 text-lg font-extrabold text-white">
-                How We Support Your Operations
-              </h2>
-            </div>
-            <span className="rounded-lg border border-[#C5A253]/40 bg-[#4A0416]/80 px-2.5 py-1 text-[11px] font-bold text-[#E8D5A3]">
-              5 Verticals
-            </span>
-          </div>
-
-          <div className="mt-4 space-y-2.5">
-            {quickDivisions.map((item) => {
-              const Icon = item.icon;
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.05] px-4 py-3 transition-all duration-500 hover:border-[#FDA4AF]/50 hover:bg-white/[0.11]"
+          <div className="absolute -right-3 -top-3 hidden h-28 w-28 rounded-tr-2xl border-r-2 border-t-2 border-[#C5A875] sm:block" />
+          <div className="relative overflow-hidden rounded-2xl border border-[#E8DCC4] bg-white p-2 shadow-[0_24px_60px_rgba(30,41,59,0.12)]">
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F3EFE7]">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={activeDivision.image}
+                  initial={{ opacity: 0, scale: 1.03 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+                  className="relative h-full w-full"
                 >
-                  <span className="flex items-center gap-3">
-                    <span className="grid h-8 w-8 place-items-center rounded-lg bg-[#FCE7EC] text-[#7A0E28] transition-transform duration-500 group-hover:scale-105">
-                      <Icon size={16} />
-                    </span>
-                    <span className="text-sm font-bold text-white">{item.label}</span>
-                  </span>
-                  <ArrowRight
-                    size={15}
-                    className="text-[#FDA4AF] transition-transform duration-500 group-hover:translate-x-1"
+                  <Image
+                    src={activeDivision.image}
+                    alt={`${activeDivision.label} operations in India`}
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 48vw"
+                    className="object-cover object-top"
                   />
-                </Link>
-              );
-            })}
-          </div>
+                </motion.div>
+              </AnimatePresence>
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1E293B]/65 via-transparent to-transparent" />
 
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 pt-4 text-xs text-[#FCE7EC]/90">
-            <span className="font-semibold">Jaipur, Rajasthan • India</span>
-            <a
-              href="tel:+919001730121"
-              className="inline-flex items-center gap-1.5 font-bold text-[#E8D5A3] transition-colors hover:text-white"
-            >
-              <Phone size={13} />
-              +91 9001730121
-            </a>
+              {/* Floating Translucent Information Panel */}
+              <div className="absolute inset-x-3 bottom-3 rounded-xl border border-white/40 bg-white/92 p-4 shadow-lg backdrop-blur-md sm:inset-x-4 sm:bottom-4 sm:p-5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#A68A56]">
+                    {activeDivision.label}
+                  </span>
+                  <div className="flex flex-wrap items-center gap-3 text-xs font-bold text-[#1E293B]">
+                    <a
+                      href="tel:+919001730118"
+                      className="inline-flex items-center gap-1 transition-colors hover:text-[#A68A56]"
+                    >
+                      <Phone size={12} className="text-[#C5A875]" />
+                      +91 9001730118
+                    </a>
+                    <a
+                      href="tel:+919602051181"
+                      className="transition-colors hover:text-[#A68A56]"
+                    >
+                      +91 9602051181
+                    </a>
+                  </div>
+                </div>
+                <p className="mt-1.5 text-xs leading-5 text-[#475569] sm:text-sm">
+                  {activeDivision.summary}
+                </p>
+                <Link
+                  href={activeDivision.href}
+                  className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-bold text-[#1E293B] transition-colors hover:text-[#A68A56]"
+                >
+                  Explore {activeDivision.label}
+                  <ArrowRight size={13} />
+                </Link>
+              </div>
+            </div>
           </div>
         </motion.div>
       </div>
 
-      {/* Bottom Glossy Feature Strip + Scroll Indicator */}
-      <div className="relative z-10 border-t border-white/15 bg-[#2A020C]/80 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-md">
+      {/* Bottom Interactive Glossy Feature Strip + Scroll Indicator */}
+      <div className="relative z-10 border-t border-[#E8DCC4] bg-white/95 backdrop-blur-md">
         <div className="container-shell grid gap-4 py-4 sm:grid-cols-3 sm:gap-6 sm:py-5">
           {heroFeatures.map((item) => {
             const Icon = item.icon;
+            const isActive = activeIndex === item.divisionIndex;
             return (
-              <div
+              <button
                 key={item.title}
-                className="group flex items-center gap-3.5 rounded-xl p-2 -m-2 transition-colors duration-500 hover:bg-white/[0.06]"
+                type="button"
+                onClick={() => setActiveIndex(item.divisionIndex)}
+                className={`group flex items-center gap-3.5 rounded-xl p-2 -m-2 text-left transition-colors duration-500 ${
+                  isActive ? "bg-[#F3EFE7]" : "hover:bg-[#FAF9F6]"
+                }`}
               >
-                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-lg border border-[#C5A253]/35 bg-[#4A0416]/85 text-[#C5A253] shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] transition-transform duration-500 group-hover:scale-105">
+                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-lg border border-[#E8DCC4] bg-[#FAF9F6] text-[#C5A875] transition-transform duration-500 group-hover:scale-105">
                   <Icon size={18} />
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-white transition-colors group-hover:text-[#FCE7EC]">
+                  <p className="text-sm font-bold text-[#1E293B] transition-colors group-hover:text-[#A68A56]">
                     {item.title}
                   </p>
-                  <p className="text-xs text-[#FCE7EC]/80">{item.subtitle}</p>
+                  <p className="text-xs text-[#64748B]">{item.subtitle}</p>
                 </div>
-              </div>
+              </button>
             );
           })}
         </div>
@@ -219,7 +273,7 @@ export default function Hero() {
               <a
                 href="#business-divisions"
                 aria-label="Scroll to Business Divisions"
-                className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#FCE7EC]/75 transition-colors hover:text-[#FDA4AF]"
+                className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#64748B] transition-colors hover:text-[#1E293B]"
               >
                 <span>Scroll</span>
                 <motion.span

@@ -3,12 +3,12 @@ import Link from "next/link";
 export default function Button({ href, children, variant = "primary", className = "" }) {
   const styles =
     variant === "outline"
-      ? "border border-white/55 bg-white/[0.08] text-white backdrop-blur-sm hover:border-[#FDA4AF] hover:bg-white/15"
+      ? "border border-[#334155]/30 bg-white/90 text-[#1E293B] backdrop-blur-sm hover:border-[#C5A875] hover:bg-[#FAF9F6]"
       : variant === "teal"
-        ? "border border-[#C5A253]/55 bg-[#4A0416] text-[#FCE7EC] hover:border-[#E8D5A3] hover:bg-[#5C071B]"
+        ? "border border-[#E8DCC4] bg-[#F3EFE7] text-[#1E293B] hover:border-[#C5A875] hover:bg-[#E8DCC4]/60"
         : variant === "gold"
-          ? "border border-[#E8D5A3]/70 bg-gradient-to-b from-[#D6B66D] via-[#C5A253] to-[#A8873D] text-[#0F172A] hover:brightness-105"
-          : "border border-[#A31637]/60 bg-gradient-to-b from-[#9F1239] via-[#7A0E28] to-[#5C071B] text-white hover:from-[#BE123C] hover:to-[#4A0416]";
+          ? "border border-[#C5A875] bg-gradient-to-r from-[#C5A875] to-[#E8DCC4] text-[#1E293B] hover:brightness-105"
+          : "border border-[#1E293B] bg-gradient-to-b from-[#334155] to-[#1E293B] text-white hover:from-[#1E293B] hover:to-[#0F172A]";
 
   return (
     <Link

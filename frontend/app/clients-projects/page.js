@@ -90,7 +90,7 @@ export default function ClientsProjectsPage() {
               const Icon = model.icon;
               return (
                 <Reveal key={model.title} delay={idx * 0.05}>
-                  <div className="gloss-panel group flex h-full flex-col rounded-2xl border border-white/15 p-7 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#F5B8C6]">
+                  <div className="gloss-panel group flex h-full flex-col rounded-2xl border border-[#E8DCC4] p-7 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#C5A875]">
                     <div className="flex items-center gap-4">
                       <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-[var(--light-teal)] text-[var(--primary)]">
                         <Icon size={23} />

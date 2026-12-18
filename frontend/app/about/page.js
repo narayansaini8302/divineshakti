@@ -12,7 +12,7 @@ export const metadata = createPageMetadata({
   description:
     "Learn about Divine Shakti Labour Solution Pvt. Limited and our commitment to dependable workforce, facility, supply, procurement, and forklift services across India.",
   path: "/about",
-  image: "/images/manpower/hyderabad-plant-team.jpg",
+  image: "/images/manpower/about-divineshakti-team.jpg",
   keywords: ["about DivineShakti", "Divine Shakti Labour Solution Pvt. Limited"],
 });
 
@@ -55,11 +55,11 @@ export default function AboutPage() {
             <Reveal delay={0.08}>
               <div className="overflow-hidden rounded-xl border border-[var(--border-subtle)] shadow-lg">
                 <Image
-                  src="/images/manpower/hyderabad-plant-team.jpg"
-                  alt="Indian industrial plant team in safety gear in Hyderabad"
+                  src="/images/manpower/about-divineshakti-team.jpg"
+                  alt="DivineShakti industrial supervisors and workforce team in safety gear"
                   width={900}
-                  height={650}
-                  className="h-[430px] w-full object-cover"
+                  height={800}
+                  className="block h-auto w-full"
                 />
               </div>
             </Reveal>

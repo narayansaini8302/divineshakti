@@ -1,11 +1,34 @@
 import Image from "next/image";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, ClipboardCheck, Clock, Layers, ShieldCheck } from "lucide-react";
 import PageHero from "@/components/common/PageHero";
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
 import Button from "@/components/common/Button";
 import Reveal from "@/components/common/Reveal";
 import JsonLd from "@/components/seo/JsonLd";
+
+const serviceStandards = [
+  {
+    title: "Requirement-Led Scoping",
+    text: "Every engagement starts with a clear assessment of your site conditions, shift structure, technical specifications, and delivery timelines.",
+    icon: ClipboardCheck,
+  },
+  {
+    title: "Quality & Safety Discipline",
+    text: "We emphasize structured orientation, pre-dispatch verification, and consistent on-site safety and hygiene practices.",
+    icon: ShieldCheck,
+  },
+  {
+    title: "Scalable Capacity",
+    text: "Whether supporting steady annual operations or seasonal production peaks, our coordination adapts to changing site demand.",
+    icon: Layers,
+  },
+  {
+    title: "Responsive Coordination",
+    text: "Direct communication channels with our Jaipur coordination team ensure rapid issue resolution and uninterrupted daily operations.",
+    icon: Clock,
+  },
+];
 
 export default function ServicePage({
   eyebrow,
@@ -54,7 +77,7 @@ export default function ServicePage({
                   {categories.map((item) => (
                     <div
                       key={item}
-                      className="gloss-panel flex items-start gap-2.5 rounded-lg border border-white/15 px-3.5 py-2.5 text-sm font-semibold text-[var(--heading)] transition-transform duration-500 hover:-translate-y-0.5 hover:border-[#F5B8C6]"
+                      className="gloss-panel flex items-start gap-2.5 rounded-lg border border-[#E8DCC4] px-3.5 py-2.5 text-sm font-semibold text-[var(--heading)] transition-transform duration-500 hover:-translate-y-0.5 hover:border-[#C5A875]"
                     >
                       <CheckCircle2 size={17} className="mt-0.5 shrink-0 text-[var(--primary)]" />
                       <span>{item}</span>
@@ -65,13 +88,13 @@ export default function ServicePage({
             </Reveal>
 
             <Reveal delay={0.08}>
-              <div className="overflow-hidden rounded-xl border border-[var(--border-subtle)] shadow-lg">
+              <div className="overflow-hidden rounded-xl border border-[#E8DCC4] bg-[#FAF9F6] shadow-lg">
                 <Image
                   src={image}
                   alt={imageAlt || title}
                   width={900}
-                  height={650}
-                  className="h-[430px] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+                  height={600}
+                  className="block h-auto w-full transition-transform duration-500 hover:scale-[1.03]"
                 />
               </div>
             </Reveal>
@@ -163,14 +186,41 @@ export default function ServicePage({
         </Container>
       </section>
 
-      <section className="py-14">
+      <section className="section-pad border-t border-[#E8DCC4] bg-[#F3EFE7]">
+        <Container>
+          <SectionHeading
+            centered
+            eyebrow="Service Assurance"
+            title="Operational Standards Across Every Engagement"
+            text="Structured processes and accountable supervision designed to keep your operations running without disruption."
+          />
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {serviceStandards.map((std, idx) => {
+              const Icon = std.icon;
+              return (
+                <Reveal key={std.title} delay={idx * 0.05}>
+                  <div className="gloss-panel flex h-full flex-col rounded-2xl border border-[#E8DCC4] bg-white p-6">
+                    <span className="grid h-11 w-11 place-items-center rounded-xl border border-[#E8DCC4] bg-[#FAF9F6] text-[#C5A875]">
+                      <Icon size={20} />
+                    </span>
+                    <h3 className="mt-5 text-base font-extrabold text-[#1E293B]">{std.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-[#64748B]">{std.text}</p>
+                  </div>
+                </Reveal>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      <section className="section-pad bg-white">
         <Container>
           <SectionHeading eyebrow="Relevant Industries" title="Supporting Diverse Business Environments" />
           <div className="mt-7 flex flex-wrap gap-3">
             {industries.map((item) => (
               <span
                 key={item}
-                className="rounded-lg border border-[var(--primary)]/20 bg-[var(--light-teal)]/50 px-4 py-2 text-sm font-bold text-[var(--primary)]"
+                className="rounded-lg border border-[#E8DCC4] bg-[#FAF9F6] px-4 py-2 text-sm font-bold text-[#1E293B]"
               >
                 {item}
               </span>
@@ -179,12 +229,12 @@ export default function ServicePage({
         </Container>
       </section>
 
-      <section className="bg-[#2A020C] py-16 text-white">
+      <section className="border-t border-[#C5A875]/30 bg-[#1E293B] py-16 text-white">
         <Container>
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
             <div>
               <h2 className="text-3xl font-extrabold text-white">{cta}</h2>
-              <p className="mt-3 max-w-2xl text-[#FCE7EC]">
+              <p className="mt-3 max-w-2xl text-[#E8DCC4]">
                 Share your requirements and our team will coordinate a practical, responsive solution.
               </p>
             </div>
@@ -192,7 +242,7 @@ export default function ServicePage({
               <Button href="/contact" variant="outline">
                 Contact Us
               </Button>
-              <Button href="/request-quote">
+              <Button href="/request-quote" variant="gold">
                 Request a Quote
                 <ArrowRight size={16} />
               </Button>

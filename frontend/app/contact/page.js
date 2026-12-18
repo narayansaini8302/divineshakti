@@ -8,7 +8,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Contact Us",
   description:
-    "Contact Divine Shakti Labour Solution Pvt. Limited in Jaipur, Rajasthan (303905) at +91 9001730121 or contact@divineshakti.co.in for manpower, facility, supply, procurement, and diesel forklift services.",
+    "Contact Divine Shakti Labour Solution Pvt. Limited in Jaipur, Rajasthan (303905) at +91 9001730118, +91 9602051181, or contact@divineshakti.co.in for manpower, facility, supply, procurement, and diesel forklift services.",
   path: "/contact",
   keywords: [
     "contact DivineShakti",
@@ -22,26 +22,25 @@ const contactItems = [
   {
     icon: MapPin,
     title: "Office Location",
-    value: "Jaipur, Rajasthan, India – 303905",
-    href: null,
+    links: [{ label: "Jaipur, Rajasthan, India – 303905", href: null }],
   },
   {
     icon: Phone,
-    title: "Mobile Number",
-    value: "+91 9001730121",
-    href: "tel:+919001730121",
+    title: "Mobile Numbers",
+    links: [
+      { label: "+91 9001730118", href: "tel:+919001730118" },
+      { label: "+91 9602051181", href: "tel:+919602051181" },
+    ],
   },
   {
     icon: Mail,
     title: "Official Email",
-    value: "contact@divineshakti.co.in",
-    href: "mailto:contact@divineshakti.co.in",
+    links: [{ label: "contact@divineshakti.co.in", href: "mailto:contact@divineshakti.co.in" }],
   },
   {
     icon: Clock,
     title: "Business Hours",
-    value: "Monday – Saturday, 9:00 AM – 6:00 PM IST",
-    href: null,
+    links: [{ label: "Monday – Saturday, 9:00 AM – 6:00 PM IST", href: null }],
   },
 ];
 
@@ -53,7 +52,7 @@ export default function ContactPage() {
         title="Start a Business Conversation"
         text="Reach out to Divine Shakti Labour Solution Pvt. Limited for workforce, facility management, material supply, procurement, or diesel forklift support."
       />
-      <section className="section-pad bg-[#1B0108]">
+      <section className="section-pad bg-[#FAF9F6]">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
@@ -69,23 +68,30 @@ export default function ContactPage() {
                   return (
                     <div
                       key={item.title}
-                      className="gloss-panel flex items-start gap-4 rounded-xl border border-white/15 p-4"
+                      className="gloss-panel flex items-start gap-4 rounded-xl border border-[#E8DCC4] p-4"
                     >
-                      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#FCE7EC] text-[#FDA4AF]">
+                      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#F3EFE7] text-[#C5A875]">
                         <Icon size={20} />
                       </div>
                       <div>
-                        <p className="text-sm font-bold text-white">{item.title}</p>
-                        {item.href ? (
-                          <a
-                            href={item.href}
-                            className="mt-0.5 inline-block text-sm font-semibold text-[#FDA4AF] transition-colors hover:text-[#5C071B]"
-                          >
-                            {item.value}
-                          </a>
-                        ) : (
-                          <p className="mt-0.5 text-sm text-[#F1D7DE]">{item.value}</p>
-                        )}
+                        <p className="text-sm font-bold text-[#1E293B]">{item.title}</p>
+                        <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
+                          {item.links.map((entry) =>
+                            entry.href ? (
+                              <a
+                                key={entry.label}
+                                href={entry.href}
+                                className="inline-block text-sm font-semibold text-[#334155] transition-colors hover:text-[#C5A875]"
+                              >
+                                {entry.label}
+                              </a>
+                            ) : (
+                              <p key={entry.label} className="text-sm text-[#475569]">
+                                {entry.label}
+                              </p>
+                            )
+                          )}
+                        </div>
                       </div>
                     </div>
                   );

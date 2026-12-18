@@ -1,59 +1,60 @@
 @import "tailwindcss";
 
 :root {
-  /* 1. Primary Brand Colors (Royal Maroon & Gold Theme matching Logo #66071F) */
-  --primary: #9F1239;
-  --primary-dark: #7A0E28;
-  --deep-teal: #4A0416;
-  --darkest-teal: #2A020C;
-  --medium-teal: #BE123C;
-  --bright-teal: #FDA4AF;
-  --light-teal: #4A0416;
-  --pale-teal: #22020B;
-  --teal-border: rgba(253, 164, 175, 0.35);
+  /* 1. Charcoal + Champagne Gold Premium Light-Theme Brand Colors */
+  --primary: #334155;
+  --primary-dark: #1E293B;
+  --secondary: #475569;
+  --deep-teal: #1E293B;
+  --darkest-teal: #0F172A;
+  --medium-teal: #C5A875;
+  --bright-teal: #C5A875;
+  --light-teal: #F3EFE7;
+  --pale-teal: #FAF9F6;
+  --teal-border: rgba(197, 168, 117, 0.45);
 
-  /* 2. Dark Luxury Neutral Colors (Zero White Backgrounds) */
-  --white: #1B0108;
-  --background: #1B0108;
-  --soft-gray: #2A020C;
-  --light-gray: rgba(252, 231, 236, 0.14);
-  --medium-gray: rgba(252, 231, 236, 0.25);
-  --slate-gray: #CBD5E1;
-  --text: #F1D7DE;
-  --dark-slate: #FCE7EC;
-  --heading: #FFFFFF;
-  --darkest-slate: #FFFFFF;
+  /* 2. Warm White & Beige Neutral Colors */
+  --white: #FFFFFF;
+  --background: #FAF9F6;
+  --soft-gray: #F3EFE7;
+  --light-gray: #E2E8F0;
+  --medium-gray: #CBD5E1;
+  --slate-gray: #64748B;
+  --text: #64748B;
+  --dark-slate: #334155;
+  --heading: #1E293B;
+  --darkest-slate: #1E293B;
 
-  /* 3. Premium Gold Accent Colors */
-  --accent: #C5A253;
-  --accent-light: #E8D5A3;
-  --accent-dark: #A8873D;
-  --pale-gold: #2A020C;
+  /* 3. Champagne Gold Accent Colors */
+  --accent: #C5A875;
+  --accent-light: #E8DCC4;
+  --accent-dark: #A68A56;
+  --pale-gold: #F3EFE7;
 
   /* 4. Semantic Surface & Button Tokens */
-  --surface: #2A020C;
-  --surface-alt: #3A0311;
-  --border-subtle: rgba(252, 231, 236, 0.16);
-  --btn-primary: #7A0E28;
-  --btn-primary-hover: #5C071B;
+  --surface: #FFFFFF;
+  --surface-alt: #F3EFE7;
+  --border-subtle: rgba(51, 65, 85, 0.14);
+  --btn-primary: #334155;
+  --btn-primary-hover: #1E293B;
 
   /* 5. Typography */
   --font-inter: "Inter", Arial, sans-serif;
   --font-jakarta: "Plus Jakarta Sans", "Inter", Arial, sans-serif;
 
-  /* 6. Global Glossy Design Tokens */
-  --gloss-surface: linear-gradient(145deg, rgba(74, 4, 22, 0.72) 0%, rgba(42, 2, 12, 0.9) 100%);
-  --gloss-border: rgba(252, 231, 236, 0.18);
-  --gloss-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.2);
-  --gloss-shadow: 0 18px 42px rgba(0, 0, 0, 0.36), 0 2px 10px rgba(102, 7, 31, 0.2);
-  --gloss-inner-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -1px 2px rgba(0, 0, 0, 0.3);
-  --gloss-blur: blur(12px);
-  --gloss-hover: 0 24px 56px rgba(0, 0, 0, 0.5), 0 0 28px rgba(253, 164, 175, 0.22);
-  --gloss-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0) 58%);
+  /* 6. Controlled Glossy Design Tokens */
+  --gloss-surface: linear-gradient(145deg, rgba(255, 255, 255, 0.98) 0%, rgba(250, 249, 246, 0.94) 100%);
+  --gloss-border: rgba(232, 220, 196, 0.85);
+  --gloss-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --gloss-shadow: 0 10px 30px rgba(30, 41, 59, 0.06), 0 2px 8px rgba(30, 41, 59, 0.04);
+  --gloss-inner-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 2px rgba(197, 168, 117, 0.08);
+  --gloss-blur: blur(10px);
+  --gloss-hover: 0 18px 40px rgba(30, 41, 59, 0.11), 0 4px 14px rgba(197, 168, 117, 0.16);
+  --gloss-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 60%);
 
-  --gloss-dark-surface: linear-gradient(145deg, rgba(74, 4, 22, 0.72) 0%, rgba(42, 2, 12, 0.9) 100%);
-  --gloss-dark-border: rgba(252, 231, 236, 0.18);
-  --gloss-dark-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -1px 2px rgba(0, 0, 0, 0.28);
+  --gloss-dark-surface: linear-gradient(145deg, rgba(51, 65, 85, 0.92) 0%, rgba(30, 41, 59, 0.98) 100%);
+  --gloss-dark-border: rgba(197, 168, 117, 0.35);
+  --gloss-dark-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 2px rgba(0, 0, 0, 0.25);
 }
 
 @theme inline {
@@ -99,7 +100,7 @@
 }
 
 .section-pad {
-  padding-block: 64px;
+  padding-block: 52px;
 }
 
 .gold-line {
@@ -137,7 +138,7 @@
   position: relative;
   background: var(--gloss-dark-surface);
   border-color: var(--gloss-dark-border);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.34), var(--gloss-dark-highlight);
+  box-shadow: var(--gloss-shadow), var(--gloss-dark-highlight);
   transition:
     box-shadow 0.8s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.75s ease,
@@ -149,14 +150,13 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 50%);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 55%);
   pointer-events: none;
 }
 
 .gloss-panel-dark:hover {
   box-shadow:
-    0 24px 54px rgba(0, 0, 0, 0.45),
-    0 0 26px rgba(253, 164, 175, 0.22),
+    var(--gloss-hover),
     var(--gloss-dark-highlight);
 }
 
@@ -198,16 +198,16 @@
 .btn-glow:hover {
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.42),
-    0 0 24px rgba(253, 164, 175, 0.35),
-    0 12px 28px rgba(102, 7, 31, 0.4);
+    0 0 24px rgba(170, 205, 220, 0.35),
+    0 12px 28px rgba(129, 166, 198, 0.4);
 }
 
 @keyframes pulseGlow {
   0%, 100% {
-    box-shadow: 0 0 0 0 rgba(197, 162, 83, 0.6);
+    box-shadow: 0 0 0 0 rgba(243, 227, 208, 0.6);
   }
   50% {
-    box-shadow: 0 0 0 7px rgba(197, 162, 83, 0);
+    box-shadow: 0 0 0 7px rgba(243, 227, 208, 0);
   }
 }
 
@@ -217,9 +217,15 @@
 
 .arch-grid-bg {
   background-image:
-    linear-gradient(to right, rgba(252, 231, 236, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(252, 231, 236, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(243, 227, 208, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 227, 208, 0.04) 1px, transparent 1px);
   background-size: 40px 40px;
+}
+
+@media (max-width: 1024px) {
+  .section-pad {
+    padding-block: 44px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -227,7 +233,7 @@
     width: min(100% - 32px, 1220px);
   }
   .section-pad {
-    padding-block: 44px;
+    padding-block: 36px;
   }
 }
 

@@ -6,7 +6,7 @@ export const metadata = createPageMetadata({
   description:
     "Bulk supply of food grains, groceries, cleaning chemicals, hygiene products, office stationery, safety gear, and industrial consumables.",
   path: "/material-supply",
-  image: "/images/material-supply/india-rice-grains.jpg",
+  image: "/images/material-supply/material-general-supply.jpg",
   keywords: ["bulk material supply", "institutional food grain supply", "safety PPE supplier"],
 });
 
@@ -16,8 +16,8 @@ export default function MaterialSupplyPage() {
       eyebrow="Supply Solutions"
       title="Material & General Supply"
       description="Coordinated sourcing and bulk delivery of food provisions, facility hygiene supplies, office stationery, and industrial consumables."
-      image="/images/material-supply/india-rice-grains.jpg"
-      imageAlt="Indian bulk rice and food grains supply"
+      image="/images/material-supply/material-general-supply.jpg"
+      imageAlt="Fresh produce and bulk food supply for Material and General Supply"
       categories={[
         "Rice, wheat & flour",
         "Pulses & food grains",

@@ -47,9 +47,10 @@ export default function RootLayout({ children }) {
           "@type":"LocalBusiness",
           name:"DivineShakti",
           legalName:"Divine Shakti Labour Solution Pvt. Limited",
-          logo:"/logo/divine-shakti-logo.jpg",
+          url:"https://divineshakti.co.in",
+          logo:"https://divineshakti.co.in/logo/divine-shakti-logo.jpg",
           email:"contact@divineshakti.co.in",
-          telephone:"+91-9001730121",
+          telephone:["+91-9001730118","+91-9602051181"],
           address:{
             "@type":"PostalAddress",
             addressLocality:"Jaipur",
@@ -57,6 +58,11 @@ export default function RootLayout({ children }) {
             postalCode:"303905",
             addressCountry:"IN"
           },
+          sameAs:[
+            "https://www.instagram.com/prem.forsure?cnvx=MWZsMjBvbHUyN3Z1eg==",
+            "https://www.facebook.com/share/18n6gxszSF/",
+            "https://www.justdial.com/Jaipur/Divine-Shakti-Labour-Solutions-Pvt-Ltd-Near-Jecrc-University-Vidhani/0141PX141-X141-251202121151-D9X8_BZDET"
+          ],
           description:"Workforce, facility management, material supply, procurement and diesel forklift service solutions."
         }} />
         <AppShell>
