@@ -1,0 +1,3 @@
+export default function FormInput({ label, name, register, error, type = "text", required = false, ...props }) {
+  return <div><label htmlFor={name} className="mb-2 block text-sm font-bold text-[var(--heading)]">{label}{required && " *"}</label><input id={name} type={type} {...register(name, { required: required ? `${label} is required` : false })} {...props} className={`h-12 w-full rounded-md border px-4 text-sm outline-none transition focus:border-[var(--primary)] focus:ring-2 focus:ring-[var(--light-teal)] ${error ? "border-red-400" : "border-slate-300"}`} />{error && <p className="mt-1 text-xs text-red-600">{error.message}</p>}</div>;
+}

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <div className="grid min-h-[70vh] place-items-center px-5 text-center"><div><p className="text-sm font-bold uppercase tracking-widest text-[var(--accent)]">404 Error</p><h1 className="mt-3 text-5xl font-bold">Page Not Found</h1><p className="mt-4">The page you requested could not be found.</p><Link href="/" className="mt-7 inline-block rounded-md bg-[var(--primary)] px-6 py-3 font-bold text-white">Return Home</Link></div></div>}
