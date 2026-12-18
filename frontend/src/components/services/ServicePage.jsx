@@ -54,7 +54,7 @@ export default function ServicePage({
                   {categories.map((item) => (
                     <div
                       key={item}
-                      className="gloss-panel flex items-start gap-2.5 rounded-lg border border-white/80 px-3.5 py-2.5 text-sm font-semibold text-[var(--heading)] transition-transform duration-500 hover:-translate-y-0.5 hover:border-[#99F6E4]"
+                      className="gloss-panel flex items-start gap-2.5 rounded-lg border border-white/15 px-3.5 py-2.5 text-sm font-semibold text-[var(--heading)] transition-transform duration-500 hover:-translate-y-0.5 hover:border-[#F5B8C6]"
                     >
                       <CheckCircle2 size={17} className="mt-0.5 shrink-0 text-[var(--primary)]" />
                       <span>{item}</span>
@@ -179,12 +179,12 @@ export default function ServicePage({
         </Container>
       </section>
 
-      <section className="bg-[#042F2E] py-16 text-white">
+      <section className="bg-[#2A020C] py-16 text-white">
         <Container>
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
             <div>
               <h2 className="text-3xl font-extrabold text-white">{cta}</h2>
-              <p className="mt-3 max-w-2xl text-[#CCFBF1]">
+              <p className="mt-3 max-w-2xl text-[#FCE7EC]">
                 Share your requirements and our team will coordinate a practical, responsive solution.
               </p>
             </div>

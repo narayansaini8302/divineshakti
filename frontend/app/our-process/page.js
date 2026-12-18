@@ -60,7 +60,7 @@ export default function OurProcessPage() {
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {steps.map(([title, text], i) => (
               <Reveal key={title} delay={i * 0.05}>
-                <div className="gloss-panel group flex h-full gap-5 rounded-xl border border-white/80 p-6 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:border-[#99F6E4]">
+                <div className="gloss-panel group flex h-full gap-5 rounded-xl border border-white/15 p-6 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:border-[#F5B8C6]">
                   <div className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-[var(--primary)] text-lg font-extrabold text-white">
                     {String(i + 1).padStart(2, "0")}
                   </div>

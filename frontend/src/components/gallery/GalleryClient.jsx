@@ -76,7 +76,7 @@ export default function GalleryClient() {
             initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1], delay: prefersReducedMotion ? 0 : idx * 0.06 }}
-            className="gloss-panel group overflow-hidden rounded-xl border border-white/80 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#99F6E4]"
+            className="gloss-panel group overflow-hidden rounded-xl border border-white/15 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#F5B8C6]"
           >
             <button
               type="button"

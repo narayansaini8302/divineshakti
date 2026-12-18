@@ -11,7 +11,7 @@ export default function GalleryPreview() {
   const featured = galleryItems.slice(0, 6);
 
   return (
-    <section className="section-pad bg-[#0F172A] text-white">
+    <section className="section-pad bg-[#160106] text-white">
       <Container>
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
@@ -22,7 +22,7 @@ export default function GalleryPreview() {
           />
           <Link
             href="/gallery"
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-[#2DD4BF]/50 bg-[#1E293B] px-5 py-3 text-sm font-bold text-[#CCFBF1] transition hover:-translate-y-0.5 hover:border-[#2DD4BF] hover:text-white"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-[#FDA4AF]/50 bg-[#1E293B] px-5 py-3 text-sm font-bold text-[#FCE7EC] transition hover:-translate-y-0.5 hover:border-[#FDA4AF] hover:text-white"
           >
             View Full Gallery
             <ArrowRight size={16} />
@@ -35,7 +35,7 @@ export default function GalleryPreview() {
               <MotionCard y={-6}>
                 <Link
                   href="/gallery"
-                  className="glow-card group relative block h-64 overflow-hidden rounded-xl border border-white/15 bg-[#1E293B] hover:border-[#2DD4BF]/75"
+                  className="glow-card group relative block h-64 overflow-hidden rounded-xl border border-white/15 bg-[#1E293B] hover:border-[#FDA4AF]/75"
                 >
                 <Image
                   src={item.src}

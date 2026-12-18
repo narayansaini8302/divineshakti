@@ -100,7 +100,7 @@ export default function BlogPage() {
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
             {guides.map((guide, idx) => (
               <Reveal key={guide.slug} delay={idx * 0.05}>
-                <article className="gloss-panel group flex h-full flex-col overflow-hidden rounded-2xl border border-white/80 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#99F6E4]">
+                <article className="gloss-panel group flex h-full flex-col overflow-hidden rounded-2xl border border-white/15 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#F5B8C6]">
                   <div className="relative h-56 overflow-hidden">
                     <Image
                       src={guide.image}

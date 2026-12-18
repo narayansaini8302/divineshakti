@@ -53,7 +53,7 @@ export default function ContactPage() {
         title="Start a Business Conversation"
         text="Reach out to Divine Shakti Labour Solution Pvt. Limited for workforce, facility management, material supply, procurement, or diesel forklift support."
       />
-      <section className="section-pad bg-[#F8FAFC]">
+      <section className="section-pad bg-[#1B0108]">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
@@ -69,22 +69,22 @@ export default function ContactPage() {
                   return (
                     <div
                       key={item.title}
-                      className="gloss-panel flex items-start gap-4 rounded-xl border border-white/80 p-4"
+                      className="gloss-panel flex items-start gap-4 rounded-xl border border-white/15 p-4"
                     >
-                      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#CCFBF1] text-[#0F766E]">
+                      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#FCE7EC] text-[#FDA4AF]">
                         <Icon size={20} />
                       </div>
                       <div>
-                        <p className="text-sm font-bold text-[#1E293B]">{item.title}</p>
+                        <p className="text-sm font-bold text-white">{item.title}</p>
                         {item.href ? (
                           <a
                             href={item.href}
-                            className="mt-0.5 inline-block text-sm font-semibold text-[#0F766E] transition-colors hover:text-[#115E59]"
+                            className="mt-0.5 inline-block text-sm font-semibold text-[#FDA4AF] transition-colors hover:text-[#5C071B]"
                           >
                             {item.value}
                           </a>
                         ) : (
-                          <p className="mt-0.5 text-sm text-[#64748B]">{item.value}</p>
+                          <p className="mt-0.5 text-sm text-[#F1D7DE]">{item.value}</p>
                         )}
                       </div>
                     </div>
@@ -92,7 +92,7 @@ export default function ContactPage() {
                 })}
               </div>
 
-              <div className="gloss-panel mt-7 overflow-hidden rounded-xl border border-white/80">
+              <div className="gloss-panel mt-7 overflow-hidden rounded-xl border border-white/15">
                 <iframe
                   title="Divine Shakti Labour Solution Pvt. Limited — Jaipur, Rajasthan 303905"
                   src="https://maps.google.com/maps?q=Jaipur,Rajasthan,303905,India&output=embed"

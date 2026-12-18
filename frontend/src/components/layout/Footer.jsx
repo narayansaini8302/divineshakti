@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[linear-gradient(180deg,#042F2E_0%,#032221_100%)] text-[#CBD5E1] shadow-[inset_0_1px_0_rgba(204,251,241,0.12)]">
+    <footer className="relative overflow-hidden bg-[linear-gradient(180deg,#2A020C_0%,#1B0108_100%)] text-[#CBD5E1] shadow-[inset_0_1px_0_rgba(252, 231, 236,0.12)]">
       <div className="container-shell grid gap-8 py-10 sm:py-14 md:grid-cols-2 lg:grid-cols-[1.35fr_0.85fr_0.95fr_1fr] lg:gap-10 lg:py-16">
         {/* Brand Introduction */}
         <div>
@@ -22,7 +22,7 @@ export default function Footer() {
               <p className="text-lg font-extrabold tracking-tight text-white sm:text-xl">
                 Divine<span className="text-[#C5A253]">Shakti</span>
               </p>
-              <p className="mt-0.5 text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[#CCFBF1] sm:text-[10px]">
+              <p className="mt-0.5 text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[#FCE7EC] sm:text-[10px]">
                 Divine Shakti Labour Solution Pvt. Limited
               </p>
             </div>
@@ -34,14 +34,14 @@ export default function Footer() {
             <span
               aria-label="Corporate profile placeholder"
               title="LinkedIn (Available upon official verification)"
-              className="grid h-8 w-8 place-items-center rounded-lg border border-[#134E4A] bg-[#134E4A]/50 text-[#CCFBF1] transition-all duration-300 hover:border-[#2DD4BF] hover:shadow-[0_0_16px_rgba(45,212,191,0.35)] sm:h-9 sm:w-9"
+              className="grid h-8 w-8 place-items-center rounded-lg border border-[#4A0416] bg-[#4A0416]/50 text-[#FCE7EC] transition-all duration-300 hover:border-[#FDA4AF] hover:shadow-[0_0_16px_rgba(253, 164, 175,0.35)] sm:h-9 sm:w-9"
             >
               <Building2 size={15} />
             </span>
             <span
               aria-label="Corporate portal placeholder"
               title="Official social channels available on request"
-              className="grid h-8 w-8 place-items-center rounded-lg border border-[#134E4A] bg-[#134E4A]/50 text-[#CCFBF1] transition-all duration-300 hover:border-[#2DD4BF] hover:shadow-[0_0_16px_rgba(45,212,191,0.35)] sm:h-9 sm:w-9"
+              className="grid h-8 w-8 place-items-center rounded-lg border border-[#4A0416] bg-[#4A0416]/50 text-[#FCE7EC] transition-all duration-300 hover:border-[#FDA4AF] hover:shadow-[0_0_16px_rgba(253, 164, 175,0.35)] sm:h-9 sm:w-9"
             >
               <Globe size={15} />
             </span>
@@ -64,7 +64,7 @@ export default function Footer() {
                 ["Insights", "/blog"],
                 ["Careers", "/careers"],
               ].map(([name, href]) => (
-                <Link key={href} href={href} className="transition-colors hover:text-[#2DD4BF]">
+                <Link key={href} href={href} className="transition-colors hover:text-[#FDA4AF]">
                   {name}
                 </Link>
               ))}
@@ -85,7 +85,7 @@ export default function Footer() {
                 ["Get a Quote", "/request-quote"],
                 ["Contact Us", "/contact"],
               ].map(([name, href]) => (
-                <Link key={href} href={href} className="transition-colors hover:text-[#2DD4BF]">
+                <Link key={href} href={href} className="transition-colors hover:text-[#FDA4AF]">
                   {name}
                 </Link>
               ))}
@@ -107,7 +107,7 @@ export default function Footer() {
               <Phone size={16} className="mt-0.5 shrink-0 text-[#C5A253]" />
               <a
                 href="tel:+919001730121"
-                className="transition-colors hover:text-[#2DD4BF]"
+                className="transition-colors hover:text-[#FDA4AF]"
               >
                 +91 9001730121
               </a>
@@ -116,7 +116,7 @@ export default function Footer() {
               <Mail size={16} className="mt-0.5 shrink-0 text-[#C5A253]" />
               <a
                 href="mailto:contact@divineshakti.co.in"
-                className="transition-colors hover:text-[#2DD4BF]"
+                className="transition-colors hover:text-[#FDA4AF]"
               >
                 contact@divineshakti.co.in
               </a>
@@ -126,17 +126,17 @@ export default function Footer() {
       </div>
 
       {/* Bottom Legal Bar */}
-      <div className="border-t border-[#134E4A]">
+      <div className="border-t border-[#4A0416]">
         <div className="container-shell flex flex-col items-center justify-between gap-2.5 py-4 text-center text-[11px] text-[#CBD5E1] sm:flex-row sm:py-5 sm:text-left sm:text-xs">
           <p>© 2026 Divine Shakti Labour Solution Pvt. Limited. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1.5">
-            <Link href="/privacy-policy" className="hover:text-[#2DD4BF]">
+            <Link href="/privacy-policy" className="hover:text-[#FDA4AF]">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-[#2DD4BF]">
+            <Link href="/terms" className="hover:text-[#FDA4AF]">
               Terms &amp; Conditions
             </Link>
-            <Link href="/disclaimer" className="hover:text-[#2DD4BF]">
+            <Link href="/disclaimer" className="hover:text-[#FDA4AF]">
               Disclaimer
             </Link>
           </div>

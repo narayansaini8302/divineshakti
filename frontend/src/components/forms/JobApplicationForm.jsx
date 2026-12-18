@@ -44,7 +44,7 @@ export default function JobApplicationForm() {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="card-shadow rounded-lg border border-slate-200 bg-white p-6 sm:p-8"
+      className="card-shadow rounded-lg border border-white/15 bg-[#2A020C] p-6 sm:p-8"
     >
       <FormStatus status={status === "loading" ? null : status} message={message} />
       <div className="grid gap-5 sm:grid-cols-2">
@@ -115,10 +115,10 @@ export default function JobApplicationForm() {
                   "Resume must be smaller than 5 MB",
               },
             })}
-            className="w-full rounded-md border border-slate-300 p-3 text-sm"
+            className="w-full rounded-md border bg-[#1B0108] text-white placeholder:text-white/40 border-white/15 p-3 text-sm"
           />
           {errors.resume && (
-            <p className="mt-1 text-xs text-red-600">{errors.resume.message}</p>
+            <p className="mt-1 text-xs text-rose-300">{errors.resume.message}</p>
           )}
         </div>
         <div className="sm:col-span-2">

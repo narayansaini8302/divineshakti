@@ -48,7 +48,7 @@ export default function ServicesPage() {
                 <Reveal key={service.slug} delay={idx * 0.05}>
                   <Link
                     href={`/${service.slug}`}
-                    className="gloss-panel group flex h-full flex-col rounded-xl border border-white/80 p-7 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#99F6E4]"
+                    className="gloss-panel group flex h-full flex-col rounded-xl border border-white/15 p-7 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#F5B8C6]"
                   >
                     <div className="grid h-12 w-12 place-items-center rounded-lg bg-[var(--light-teal)] text-[var(--primary)] transition-colors group-hover:bg-[var(--primary)] group-hover:text-white">
                       <Icon size={24} />

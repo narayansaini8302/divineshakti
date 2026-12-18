@@ -64,10 +64,10 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 border-b border-white/70 bg-white/85 backdrop-blur-md transition-all duration-500 ${
+        className={`fixed inset-x-0 top-0 z-50 border-b border-white/15 backdrop-blur-md transition-all duration-500 ${
           scrolled
-            ? "shadow-[inset_0_-1px_0_rgba(226,232,240,0.9),0_12px_34px_rgba(4,47,46,0.09)]"
-            : "shadow-[inset_0_-1px_0_rgba(226,232,240,0.65)]"
+            ? "bg-[#2A020C]/95 shadow-[inset_0_-1px_0_rgba(255,255,255,0.12),0_14px_38px_rgba(42,2,12,0.35)]"
+            : "bg-[#4A0416]/90 shadow-[inset_0_-1px_0_rgba(255,255,255,0.1)]"
         }`}
       >
         <div
@@ -81,7 +81,7 @@ export default function Navbar() {
             className="group flex min-w-0 shrink items-center gap-2 sm:gap-2.5"
             aria-label="DivineShakti home"
           >
-            <div className="relative grid h-9 w-[54px] shrink-0 place-items-center overflow-hidden rounded-md bg-[#66071F] ring-1 ring-[#66071F]/25 shadow-xs sm:h-10 sm:w-[62px]">
+            <div className="relative grid h-9 w-[54px] shrink-0 place-items-center overflow-hidden rounded-md bg-[#66071F] ring-1 ring-white/25 shadow-xs sm:h-10 sm:w-[62px]">
               <Image
                 src="/logo/divine-shakti-logo.jpg"
                 alt="Divine Shakti Labour Solution Pvt. Limited logo"
@@ -92,10 +92,10 @@ export default function Navbar() {
               />
             </div>
             <div className="flex min-w-0 flex-col leading-none">
-              <span className="truncate text-[15px] font-extrabold tracking-tight text-[#1E293B] sm:text-[16px]">
-                Divine<span className="text-[#0F766E]">Shakti</span>
+              <span className="truncate text-[15px] font-extrabold tracking-tight text-white sm:text-[16px]">
+                Divine<span className="text-[#E8D5A3]">Shakti</span>
               </span>
-              <span className="mt-1 truncate text-[8px] font-semibold uppercase tracking-[0.12em] text-[#64748B] sm:text-[8.5px] sm:tracking-[0.14em]">
+              <span className="mt-1 truncate text-[8px] font-semibold uppercase tracking-[0.12em] text-[#FCE7EC]/85 sm:text-[8.5px] sm:tracking-[0.14em]">
                 Divine Shakti Labour Solution Pvt. Limited
               </span>
             </div>
@@ -118,15 +118,15 @@ export default function Navbar() {
                     onClick={() => setDesktopOpen(null)}
                     className={`relative flex items-center gap-1 whitespace-nowrap rounded-md px-3 py-2 text-[13.5px] font-semibold transition-colors ${
                       active
-                        ? "bg-[#CCFBF1]/70 text-[#0F766E]"
-                        : "text-[#475569] hover:bg-[#F1F5F9] hover:text-[#0F766E]"
+                        ? "bg-white/15 text-[#E8D5A3]"
+                        : "text-[#FCE7EC]/90 hover:bg-white/10 hover:text-white"
                     }`}
                   >
                     {item.label}
                     {item.dropdown && (
                       <ChevronDown
                         size={14}
-                        className={`opacity-70 transition-transform duration-200 ${
+                        className={`opacity-75 transition-transform duration-200 ${
                           isDesktopOpen ? "rotate-180" : ""
                         }`}
                       />
@@ -141,7 +141,7 @@ export default function Navbar() {
                           : "invisible pointer-events-none translate-y-2 opacity-0"
                       }`}
                     >
-                      <div className="rounded-xl border border-white/80 bg-white/95 p-1.5 shadow-[0_20px_50px_rgba(4,47,46,0.14),inset_0_1px_0_rgba(255,255,255,0.95)] backdrop-blur-lg">
+                      <div className="rounded-xl border border-white/15 bg-[#2A020C]/95 p-1.5 shadow-[0_22px_50px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-lg">
                         {item.dropdown.map((sub) => {
                           const subActive = pathname === sub.href.split("#")[0];
                           return (
@@ -151,12 +151,12 @@ export default function Navbar() {
                               onClick={() => setDesktopOpen(null)}
                               className={`flex items-center justify-between rounded-lg px-3.5 py-2.5 text-[13px] font-semibold transition-colors ${
                                 subActive
-                                  ? "bg-[#CCFBF1] text-[#0F766E]"
-                                  : "text-[#1E293B] hover:bg-[#F0FDFA] hover:text-[#0F766E]"
+                                  ? "bg-[#7A0E28] text-[#E8D5A3]"
+                                  : "text-[#FCE7EC] hover:bg-white/10 hover:text-white"
                               }`}
                             >
                               <span>{sub.label}</span>
-                              <ArrowRight size={13} className="opacity-40" />
+                              <ArrowRight size={13} className="opacity-50" />
                             </Link>
                           );
                         })}
@@ -172,7 +172,7 @@ export default function Navbar() {
           <div className="flex shrink-0 items-center gap-2.5">
             <Link
               href="/request-quote"
-              className="btn-glow hidden items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#14B8A6]/45 bg-gradient-to-b from-[#14B8A6] via-[#0F766E] to-[#115E59] px-4 py-2.5 text-[13px] font-bold text-white hover:-translate-y-0.5 sm:inline-flex"
+              className="btn-glow hidden items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#E8D5A3]/70 bg-gradient-to-b from-[#D6B66D] via-[#C5A253] to-[#A8873D] px-4 py-2.5 text-[13px] font-bold text-[#0F172A] hover:-translate-y-0.5 hover:brightness-105 sm:inline-flex"
             >
               Get a Quote
               <ArrowRight size={14} />
@@ -184,7 +184,7 @@ export default function Navbar() {
               aria-expanded={open}
               aria-controls="mobile-nav-drawer"
               aria-label={open ? "Close menu" : "Open menu"}
-              className="grid h-10 w-10 place-items-center rounded-md border border-[#E2E8F0] bg-white text-[#1E293B] transition-colors hover:bg-[#F8FAFC] lg:hidden"
+              className="grid h-10 w-10 place-items-center rounded-md border border-white/20 bg-white/10 text-white transition-colors hover:bg-white/20 lg:hidden"
             >
               {open ? <X size={20} /> : <Menu size={20} />}
             </button>
@@ -195,7 +195,7 @@ export default function Navbar() {
       {/* Backdrop Overlay */}
       <div
         onClick={() => setOpen(false)}
-        className={`fixed inset-0 z-40 bg-slate-950/50 backdrop-blur-sm transition-opacity duration-300 lg:hidden ${
+        className={`fixed inset-0 z-40 bg-black/60 backdrop-blur-sm transition-opacity duration-300 lg:hidden ${
           open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
         }`}
         aria-hidden="true"
@@ -206,13 +206,13 @@ export default function Navbar() {
         id="mobile-nav-drawer"
         aria-label="Mobile navigation"
         aria-hidden={!open}
-        className={`fixed inset-y-0 right-0 z-50 flex w-[88vw] max-w-[340px] flex-col bg-white shadow-2xl transition-transform duration-300 ease-out lg:hidden ${
+        className={`fixed inset-y-0 right-0 z-50 flex w-[88vw] max-w-[340px] flex-col border-l border-white/15 bg-[#2A020C] text-white shadow-2xl transition-transform duration-300 ease-out lg:hidden ${
           open ? "translate-x-0" : "translate-x-full pointer-events-none"
         }`}
       >
-        <div className="flex h-16 shrink-0 items-center justify-between border-b border-[#E2E8F0] px-4 sm:px-5">
+        <div className="flex h-16 shrink-0 items-center justify-between border-b border-white/15 px-4 sm:px-5">
           <Link href="/" onClick={() => setOpen(false)} className="flex items-center gap-2.5">
-            <div className="grid h-10 w-[60px] shrink-0 place-items-center overflow-hidden rounded-md bg-[#66071F] ring-1 ring-[#66071F]/25">
+            <div className="grid h-10 w-[60px] shrink-0 place-items-center overflow-hidden rounded-md bg-[#66071F] ring-1 ring-white/25">
               <Image
                 src="/logo/divine-shakti-logo.jpg"
                 alt="Divine Shakti Labour Solution Pvt. Limited logo"
@@ -222,11 +222,11 @@ export default function Navbar() {
               />
             </div>
             <div className="leading-none">
-              <span className="block text-[15px] font-extrabold tracking-tight text-[#1E293B]">
-                Divine<span className="text-[#0F766E]">Shakti</span>
+              <span className="block text-[15px] font-extrabold tracking-tight text-white">
+                Divine<span className="text-[#E8D5A3]">Shakti</span>
               </span>
-              <span className="mt-1 block text-[8.5px] font-semibold uppercase tracking-[0.14em] text-[#64748B]">
-                Divine Shakti Labour Solution Pvt. Limited
+              <span className="mt-1 block text-[8.5px] font-semibold uppercase tracking-[0.14em] text-[#FCE7EC]/80">
+                Divine Shakti Labour Solution
               </span>
             </div>
           </Link>
@@ -234,7 +234,7 @@ export default function Navbar() {
             type="button"
             onClick={() => setOpen(false)}
             aria-label="Close menu"
-            className="grid h-9 w-9 place-items-center rounded-md border border-[#E2E8F0] text-[#1E293B]"
+            className="grid h-9 w-9 place-items-center rounded-md border border-white/20 bg-white/10 text-white"
           >
             <X size={18} />
           </button>
@@ -253,8 +253,8 @@ export default function Navbar() {
                       onClick={() => setOpen(false)}
                       className={`flex-1 rounded-lg px-3.5 py-3 text-[15px] font-semibold transition-colors ${
                         active
-                          ? "bg-[#CCFBF1]/70 text-[#0F766E]"
-                          : "text-[#1E293B] hover:bg-[#F8FAFC]"
+                          ? "bg-[#7A0E28] text-[#E8D5A3]"
+                          : "text-[#FCE7EC] hover:bg-white/10 hover:text-white"
                       }`}
                     >
                       {item.label}
@@ -265,12 +265,12 @@ export default function Navbar() {
                         onClick={() => setOpenDropdown(expanded ? null : item.label)}
                         aria-expanded={expanded}
                         aria-label={`Toggle ${item.label} submenu`}
-                        className="ml-1 grid h-10 w-10 place-items-center rounded-lg text-[#1E293B] hover:bg-[#F8FAFC]"
+                        className="ml-1 grid h-10 w-10 place-items-center rounded-lg text-[#FCE7EC] hover:bg-white/10"
                       >
                         <ChevronDown
                           size={18}
                           className={`transition-transform duration-200 ${
-                            expanded ? "rotate-180 text-[#0F766E]" : ""
+                            expanded ? "rotate-180 text-[#E8D5A3]" : ""
                           }`}
                         />
                       </button>
@@ -284,13 +284,13 @@ export default function Navbar() {
                       }`}
                     >
                       <div className="overflow-hidden">
-                        <div className="ml-4 mt-1 space-y-0.5 border-l-2 border-[#CCFBF1] pl-3 pb-2">
+                        <div className="ml-4 mt-1 space-y-0.5 border-l-2 border-[#7A0E28] pl-3 pb-2">
                           {item.dropdown.map((sub) => (
                             <Link
                               key={sub.label}
                               href={sub.href}
                               onClick={() => setOpen(false)}
-                              className="block rounded-lg px-3 py-2 text-[14px] font-medium text-[#64748B] hover:bg-[#F0FDFA] hover:text-[#0F766E]"
+                              className="block rounded-lg px-3 py-2 text-[14px] font-medium text-[#FCE7EC]/85 hover:bg-white/10 hover:text-white"
                             >
                               {sub.label}
                             </Link>
@@ -305,18 +305,18 @@ export default function Navbar() {
           </div>
         </nav>
 
-        <div className="shrink-0 space-y-2.5 border-t border-[#E2E8F0] bg-[#F8FAFC] p-4">
+        <div className="shrink-0 space-y-2.5 border-t border-white/15 bg-[#1B0108] p-4">
           <Link
             href="/contact"
             onClick={() => setOpen(false)}
-            className="flex w-full items-center justify-center rounded-lg border border-[#0F766E]/30 bg-white px-5 py-3 text-center text-sm font-bold text-[#0F766E] transition-colors hover:bg-[#F0FDFA]"
+            className="flex w-full items-center justify-center rounded-lg border border-white/25 bg-white/10 px-5 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-white/20"
           >
             Contact Us
           </Link>
           <Link
             href="/request-quote"
             onClick={() => setOpen(false)}
-            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-3 text-center text-sm font-bold text-white shadow-sm hover:bg-[#115E59]"
+            className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#E8D5A3]/70 bg-gradient-to-b from-[#D6B66D] via-[#C5A253] to-[#A8873D] px-5 py-3 text-center text-sm font-bold text-[#0F172A] shadow-sm"
           >
             Get a Quote
             <ArrowRight size={15} />

@@ -46,7 +46,7 @@ const industryCards = [
 
 export default function IndustriesSection() {
   return (
-    <section className="section-pad bg-[#F1F5F9]">
+    <section className="section-pad bg-[#1B0108]">
       <Container>
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
@@ -56,7 +56,7 @@ export default function IndustriesSection() {
           />
           <Link
             href="/industries"
-            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#0F766E] transition-colors hover:text-[#115E59]"
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#E8D5A3] transition-colors hover:text-white"
           >
             Explore All Industries
             <ArrowRight size={15} />
@@ -75,7 +75,7 @@ export default function IndustriesSection() {
                 <MotionCard y={-5}>
                   <Link
                     href="/industries"
-                    className="glow-card group relative block h-64 overflow-hidden rounded-2xl border border-[#E2E8F0] shadow-sm hover:border-[#2DD4BF]/70"
+                    className="glow-card group relative block h-64 overflow-hidden rounded-2xl border border-[#E2E8F0] shadow-sm hover:border-[#FDA4AF]/70"
                   >
                     <Image
                       src={industry.image}
@@ -84,10 +84,10 @@ export default function IndustriesSection() {
                       sizes={isFeatured ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 50vw, 25vw"}
                       className="object-cover transition-transform duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#042F2E]/90 via-[#042F2E]/45 to-[#042F2E]/15 transition-opacity duration-300 group-hover:from-[#042F2E]/95" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#2A020C]/90 via-[#2A020C]/45 to-[#2A020C]/15 transition-opacity duration-300 group-hover:from-[#2A020C]/95" />
                     <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                       <h3 className="text-xl font-extrabold text-white">{industry.title}</h3>
-                      <p className="mt-1.5 text-sm leading-6 text-[#CCFBF1]/90">
+                      <p className="mt-1.5 text-sm leading-6 text-[#FCE7EC]/90">
                         {industry.description}
                       </p>
                     </div>

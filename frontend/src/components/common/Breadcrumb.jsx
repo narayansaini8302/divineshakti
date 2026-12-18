@@ -7,7 +7,7 @@ export default function Breadcrumb({ items = [], dark = false }) {
       <Link
         href="/"
         className={`inline-flex items-center gap-1 transition-colors ${
-          dark ? "text-[#CCFBF1] hover:text-white" : "text-[var(--text)] hover:text-[var(--primary)]"
+          dark ? "text-[#FCE7EC] hover:text-white" : "text-[var(--text)] hover:text-[var(--primary)]"
         }`}
       >
         <Home size={13} />
@@ -17,7 +17,7 @@ export default function Breadcrumb({ items = [], dark = false }) {
         const isLast = idx === items.length - 1;
         return (
           <span key={item.label} className="inline-flex items-center gap-1.5">
-            <ChevronRight size={13} className={dark ? "text-[#2DD4BF]/70" : "text-slate-400"} />
+            <ChevronRight size={13} className={dark ? "text-[#FDA4AF]/70" : "text-slate-400"} />
             {isLast || !item.href ? (
               <span className={dark ? "font-semibold text-white" : "font-semibold text-[var(--heading)]"}>
                 {item.label}
@@ -26,7 +26,7 @@ export default function Breadcrumb({ items = [], dark = false }) {
               <Link
                 href={item.href}
                 className={`transition-colors ${
-                  dark ? "text-[#CCFBF1] hover:text-white" : "text-[var(--text)] hover:text-[var(--primary)]"
+                  dark ? "text-[#FCE7EC] hover:text-white" : "text-[var(--text)] hover:text-[var(--primary)]"
                 }`}
               >
                 {item.label}

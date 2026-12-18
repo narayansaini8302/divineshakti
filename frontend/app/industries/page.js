@@ -41,7 +41,7 @@ export default function IndustriesPage() {
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {industries.map((industry, index) => (
               <Reveal key={industry.title} delay={index * 0.04}>
-                <article className="gloss-panel group flex h-full flex-col overflow-hidden rounded-xl border border-white/80 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#99F6E4]">
+                <article className="gloss-panel group flex h-full flex-col overflow-hidden rounded-xl border border-white/15 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1.5 hover:border-[#F5B8C6]">
                   <div className="relative h-48 overflow-hidden">
                     <Image
                       src={industryImages[index]}

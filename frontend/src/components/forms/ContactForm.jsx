@@ -42,7 +42,7 @@ export default function ContactForm({ embedded = false }) {
       className={
         embedded
           ? ""
-          : "card-shadow rounded-lg border border-slate-200 bg-white p-6 sm:p-8"
+          : "card-shadow rounded-lg border border-white/15 bg-[#2A020C] p-6 sm:p-8"
       }
     >
       <FormStatus status={status === "loading" ? null : status} message={message} />
@@ -81,10 +81,10 @@ export default function ContactForm({ embedded = false }) {
           </label>
           <input
             {...register("subject", { required: "Subject is required" })}
-            className="h-11 w-full rounded-md border border-slate-300 px-3.5 text-sm text-[var(--heading)] focus:border-[var(--primary)] focus:outline-none"
+            className="h-11 w-full rounded-md border bg-[#1B0108] text-white placeholder:text-white/40 border-white/15 px-3.5 text-sm text-[var(--heading)] focus:border-[var(--primary)] focus:outline-none"
           />
           {errors.subject && (
-            <p className="mt-1 text-xs text-red-600">{errors.subject.message}</p>
+            <p className="mt-1 text-xs text-rose-300">{errors.subject.message}</p>
           )}
         </div>
         <div className="sm:col-span-2">
@@ -93,7 +93,7 @@ export default function ContactForm({ embedded = false }) {
           </label>
           <select
             {...register("enquiryType", { required: "Enquiry type is required" })}
-            className="h-11 w-full rounded-md border border-slate-300 px-3.5 text-sm text-[var(--heading)] focus:border-[var(--primary)] focus:outline-none"
+            className="h-11 w-full rounded-md border bg-[#1B0108] text-white placeholder:text-white/40 border-white/15 px-3.5 text-sm text-[var(--heading)] focus:border-[var(--primary)] focus:outline-none"
           >
             <option value="">Select service</option>
             {[
@@ -109,7 +109,7 @@ export default function ContactForm({ embedded = false }) {
             ))}
           </select>
           {errors.enquiryType && (
-            <p className="mt-1 text-xs text-red-600">{errors.enquiryType.message}</p>
+            <p className="mt-1 text-xs text-rose-300">{errors.enquiryType.message}</p>
           )}
         </div>
         <div className="sm:col-span-2">
